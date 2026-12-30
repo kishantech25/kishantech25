@@ -30,7 +30,7 @@ src="https://www.sarvika.com/wp-content/uploads/2021/03/Backend-Developer-Python
 
 ## 🏦 Standard Chartered Bank - SC Mobile / EOPS System
 ### Software Engineer | Tata Consultancy Services (TCS)
-**July 2025 - Present**
+**July 2025 - June 2026**
 
 Working on enterprise banking applications focused on customer onboarding, compliance verification and workflow automation.
 
@@ -47,7 +47,7 @@ Key Contributions:
 
 ---
 
-## 🏢 MarketFlow – E-commerce Microservices Platform
+## 🏢 MarketFlow – E-commerce Microservices Platform (working)
 
 Designed and developed MarketFlow, a scalable e-commerce platform based on a microservices architecture, focusing on modular service development, secure authentication, distributed communication, and efficient transaction processing.
 
