@@ -47,21 +47,15 @@ Key Contributions:
 
 ---
 
-## 🏢 YCCEYA Business Ecosystem Platform
+## 🏢 MarketFlow – E-commerce Microservices Platform
 
-Worked on a monolithic Java application developed to support small businesses and shops through a digital ecosystem.
+Designed and developed MarketFlow, a scalable e-commerce platform based on a microservices architecture, focusing on modular service development, secure authentication, distributed communication, and efficient transaction processing.
 
-Key Contributions:
-
-- Developed Java backend modules using Core Java concepts.
-- Implemented MVC architecture using Java Servlets and JSP.
-- Developed reusable business services and application components.
-- Integrated MySQL database with backend application modules.
-- Created JUnit test cases for application validation.
-- Worked on CRUD operations and database-driven features.
-- Collaborated with team members for application enhancement and maintenance.
-
-
+- Developing modular services for Authentication, Users, Products, Cart, Orders, and Payments.
+- Implementing secure authentication using Spring Security, JWT, and RBAC.
+- Integrating Spring Cloud Gateway and Netflix Eureka for API routing and service discovery.
+- Exploring Redis caching and Apache Kafka for distributed communication and event-driven processing.
+- Using MySQL, Spring Data JPA, Docker, and React.
 ---
 
 # 🚀 Featured Projects
